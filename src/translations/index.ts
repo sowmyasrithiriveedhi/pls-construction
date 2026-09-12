@@ -1,14 +1,13 @@
 export type Language = "en" | "te";
 
 type TranslationKeys = {
-
-  //home page
+  // Home page
   homeTitle1: string;
   homeDesc1: string;
   homeTitle2: string;
   homeDesc2: string;
 
-  //hero section
+  // Hero section
   heroQuote: string;
 
   // Navbar
@@ -22,7 +21,6 @@ type TranslationKeys = {
   // Materials dropdown
   columnBoxes: string;
   cuttingMachine: string;
-  pillarBoxes: string;
   sidewallSheets: string;
   ironJockeys: string;
   slabSheets: string;
@@ -34,9 +32,6 @@ type TranslationKeys = {
 
   cuttingMachineTitle: string;
   cuttingMachineDesc: string;
-
-  pillarBoxesTitle: string;
-  pillarBoxesDesc: string;
 
   sidewallSheetsTitle: string;
   sidewallSheetsDesc: string;
@@ -50,11 +45,17 @@ type TranslationKeys = {
   flintBeamSheetsTitle: string;
   flintBeamSheetsDesc: string;
 
-  // Location dropdown
+  // Location dropdown & details
   kisanNagar: string;
   allipuram: string;
   locationTitle: string;
   getDirections: string;
+
+  // Gallery
+  galleryTitle: string;
+  slabBeamShuttering: string;
+  columnShuttering: string;
+  retainingWall: string;
 
   // About Page
   aboutTitle: string;
@@ -68,28 +69,23 @@ type TranslationKeys = {
   call: string;
   whatsapp: string;
 
-
-
   // Footer
   footerRights: string;
 };
 
 export const translations: Record<Language, TranslationKeys> = {
   en: {
-
     // Home Page
     homeTitle1: "High-Quality Construction Materials",
     homeDesc1:
       "We provide durable and high-strength construction materials designed to build strong foundations and long-lasting structures. Trusted by contractors and builders across locations.",
- 
+
     homeTitle2: "Reliable Service & On-Time Delivery",
     homeDesc2:
       "With multiple branch locations and a strong supply network, we ensure timely delivery and customer satisfaction. We focus on reliability, trust, and long-term partnerships.",
 
-
     // Hero Section
     heroQuote: "The Foundation Starts With Us.",
-
 
     // Navbar
     home: "Home",
@@ -102,7 +98,6 @@ export const translations: Record<Language, TranslationKeys> = {
     // Materials dropdown
     columnBoxes: "Column Boxes",
     cuttingMachine: "Cutting Machine",
-    pillarBoxes: "Pillar Boxes",
     sidewallSheets: "Sidewall Sheets",
     ironJockeys: "Iron Jockeys",
     slabSheets: "Slab Sheets",
@@ -116,10 +111,6 @@ export const translations: Record<Language, TranslationKeys> = {
     cuttingMachineTitle: "Cutting Machine",
     cuttingMachineDesc:
       "Cutting machines are used to cut construction materials with precision and speed for efficient site work.",
-
-    pillarBoxesTitle: "Pillar Boxes",
-    pillarBoxesDesc:
-      "Pillar boxes are designed to shape and support pillars during concrete casting for strong vertical structures.",
 
     sidewallSheetsTitle: "Sidewall Sheets",
     sidewallSheetsDesc:
@@ -135,8 +126,7 @@ export const translations: Record<Language, TranslationKeys> = {
 
     flintBeamSheetsTitle: "Flint Beam Sheets",
     flintBeamSheetsDesc:
-     "Flint beam sheets are used in beam shuttering systems to maintain beam shape and support during casting.",
-
+      "Flint beam sheets are used in beam shuttering systems to maintain beam shape and support during casting.",
 
     // Location dropdown
     kisanNagar: "Kisan Nagar",
@@ -144,6 +134,11 @@ export const translations: Record<Language, TranslationKeys> = {
     locationTitle: "Location",
     getDirections: "Get Directions",
 
+    // Gallery
+    galleryTitle: "Gallery",
+    slabBeamShuttering: "Slab & Beam Shuttering",
+    columnShuttering: "Column Shuttering",
+    retainingWall: "Retaining Wall",
 
     // About Page
     aboutTitle: "PLS Construction Materials",
@@ -160,19 +155,15 @@ export const translations: Record<Language, TranslationKeys> = {
     call: "Call Now",
     whatsapp: "WhatsApp",
 
-    //footer
+    // Footer
     footerRights: "All rights reserved.",
-
-    
   },
 
   te: {
-
-
     // Home Page
-    homeTitle1: "ఉన్నత నాణ్యత గల నిర్మాణ పదార్థాలు",
+    homeTitle1: "ఉన్నత నాణ్యత గల నిర్మాణ સામగ్రి",
     homeDesc1:
-      "బలమైన పునాదులు మరియు దీర్ఘకాలిక నిర్మాణాల కోసం మేము నాణ్యమైన మరియు బలమైన నిర్మాణ పదార్థాలను అందిస్తున్నాము. కాంట్రాక్టర్లు మరియు బిల్డర్ల విశ్వాసం పొందాము.",
+      "బలమైన పునాదులు మరియు దీర్ఘకాలిక నిర్మాణాల కోసం మేము నాణ్యమైన మరియు బలమైన నిర్మాణ సామగ్రిని అందిస్తున్నాము. కాంట్రాక్టర్లు మరియు బిల్డర్ల విశ్వాసం పొందాము.",
 
     homeTitle2: "నమ్మకమైన సేవ & సమయానికి డెలివరీ",
     homeDesc2:
@@ -180,20 +171,18 @@ export const translations: Record<Language, TranslationKeys> = {
 
     // Hero Section
     heroQuote: "పునాది మా దగ్గరే ప్రారంభమవుతుంది.",
-      
+
     // Navbar
     home: "హోమ్",
-    materials: "పదార్థాలు",
+    materials: "మెటీరియల్స్",
     gallery: "గ్యాలరీ",
-    location: "స్థానం",
+    location: "లొకేషన్",
     about: "మా గురించి",
     contact: "సంప్రదించండి",
-
 
     // Materials dropdown
     columnBoxes: "కాలమ్ బాక్స్‌లు",
     cuttingMachine: "కట్టింగ్ మెషీన్",
-    pillarBoxes: "పిల్లర్ బాక్స్‌లు",
     sidewallSheets: "సైడ్‌వాల్ షీట్లు",
     ironJockeys: "ఐరన్ జాకీలు",
     slabSheets: "స్లాబ్ షీట్లు",
@@ -202,56 +191,56 @@ export const translations: Record<Language, TranslationKeys> = {
     // Materials Pages
     columnBoxesTitle: "కాలమ్ బాక్స్‌లు",
     columnBoxesDesc:
-      "కాలమ్ బాక్స్‌లు కాంక్రీట్ కాలమ్‌ల కాస్టింగ్ సమయంలో మద్దతు ఇవ్వడానికి ఉపయోగిస్తారు. ఇవి బలమైన నిర్మాణ సరళిని అందిస్తాయి.",
+      "కాలమ్ బాక్స్‌లు కాంక్రీట్ కాలమ్‌ల కాస్టింగ్ సమయంలో మద్దతు ఇవ్వడానికి ఉపయోగిస్తారు. ఇవి బలమైన నిర్మాణ అమరికను అందిస్తాయి.",
 
     cuttingMachineTitle: "కట్టింగ్ మెషీన్",
     cuttingMachineDesc:
-      "కట్టింగ్ మెషీన్ నిర్మాణ పదార్థాలను ఖచ్చితంగా మరియు వేగంగా కట్ చేయడానికి ఉపయోగిస్తారు.",
-
-    pillarBoxesTitle: "పిల్లర్ బాక్స్‌లు",
-    pillarBoxesDesc:
-      "పిల్లర్ బాక్స్‌లు పిల్లర్ కాస్టింగ్ సమయంలో ఆకారం మరియు మద్దతు ఇవ్వడానికి ఉపయోగిస్తారు.",
+      "సైట్ వద్ద నిర్మాణ సామగ్రిని ఖచ్చితంగా మరియు వేగంగా కత్తిరించడానికి కట్టింగ్ మెషీన్లను ఉపయోగిస్తారు.",
 
     sidewallSheetsTitle: "సైడ్‌వాల్ షీట్లు",
     sidewallSheetsDesc:
-      "సైడ్‌వాల్ షీట్లు గోడ షట్టరింగ్ కోసం ఉపయోగించి మద్దతు మరియు మంచి ఫినిషింగ్ ఇస్తాయి.",
+      "సైడ్‌వాల్ షీట్లను గోడల షట్టరింగ్ కోసం ఉపయోగిస్తారు. ఇవి నిర్మాణానికి బలమైన మద్దతు మరియు నునుపైన ఫినిషింగ్ అందిస్తాయి.",
 
     ironJockeysTitle: "ఐరన్ జాకీలు",
     ironJockeysDesc:
-      "ఐరన్ జాకీలు స్లాబ్ మరియు బీమ్ షట్టరింగ్ సమయంలో తాత్కాలిక బలమైన మద్దతు ఇస్తాయి.",
+      "ఐరన్ జాకీలు స్లాబ్ మరియు బీమ్ షట్టరింగ్ సమయంలో తాత్కాలికంగా బలమైన మద్దతును అందిస్తాయి.",
 
     slabSheetsTitle: "స్లాబ్ షీట్లు",
     slabSheetsDesc:
-      "స్లాబ్ షీట్లు స్లాబ్ కాంక్రీట్ పనులకు మద్దతు ఇవ్వడానికి ఉపయోగిస్తారు.",
+      "స్లాబ్ షీట్లను స్లాబ్ కాంక్రీట్ పనులకు మద్దతుగా మరియు సమానమైన ఉపరితలం పొందేందుకు ఉపయోగిస్తారు.",
 
     flintBeamSheetsTitle: "ఫ్లింట్ బీమ్ షీట్లు",
     flintBeamSheetsDesc:
-      "ఫ్లింట్ బీమ్ షీట్లు బీమ్ షట్టరింగ్ సమయంలో ఆకారం మరియు మద్దతు కోసం ఉపయోగిస్తారు.",
-
+      "బీమ్ షట్టరింగ్ సమయంలో బీమ్‌ల ఆకారాన్ని నిలబెట్టడానికి మరియు మద్దతు ఇవ్వడానికి ఫ్లింట్ బీమ్ షీట్లను ఉపయోగిస్తారు.",
 
     // Location dropdown
     kisanNagar: "కిసాన్ నగర్",
     allipuram: "అల్లిపురం",
-    locationTitle: "స్థానం",
-    getDirections: "దిశలు చూడండి",
+    locationTitle: "లొకేషన్",
+    getDirections: "రూట్ చూడండి",
+
+    // Gallery
+    galleryTitle: "గ్యాలరీ",
+    slabBeamShuttering: "స్లాబ్ & బీమ్ షట్టరింగ్",
+    columnShuttering: "కాలమ్ షట్టరింగ్",
+    retainingWall: "రిటైనింగ్ వాల్",
 
     // About Page
     aboutTitle: "PLS కన్స్ట్రక్షన్ మెటీరియల్స్",
     aboutDesc1:
-      "PLS కన్స్ట్రక్షన్ మెటీరియల్స్ బలమైన నిర్మాణాల కోసం నాణ్యమైన పదార్థాలను అందిస్తుంది.",
+      "PLS కన్స్ట్రక్షన్ మెటీరియల్స్ బలమైన మరియు మన్నికైన నిర్మాణాల కోసం నాణ్యమైన సామగ్రిని అందించడానికి కట్టుబడి ఉంది.",
     aboutDesc2:
-      "కిసాన్ నగర్ మరియు అల్లిపురం ప్రాంతాలలో మేము నమ్మకమైన సేవలను అందిస్తున్నాము.",
-    tagline: "బలమైన పదార్థాలు. నమ్మకమైన సేవ. దృఢమైన పునాది.",
+      "కిసాన్ నగర్ మరియు అల్లిపురంలలో నమ్మకమైన ఉత్పత్తులు మరియు శాఖలతో మేము బిల్డర్లు మరియు వినియోగదారులకు సేవలు అందిస్తున్నాము.",
+    tagline: "బలమైన సామగ్రి. నమ్మకమైన సేవ. దృఢమైన పునాది.",
 
     // Contact Page
     contactTitle: "సంప్రదించండి",
     contactDesc:
-      "నాణ్యమైన నిర్మాణ పదార్థాలు మరియు నమ్మకమైన సేవ కోసం PLS కన్స్ట్రక్షన్ మెటీరియల్స్ ను సంప్రదించండి.",
+      "నాణ్యమైన నిర్మాణ సామగ్రి మరియు నమ్మకమైన సేవ కోసం PLS కన్స్ట్రక్షన్ మెటీరియల్స్ ను సంప్రదించండి.",
     call: "కాల్ చేయండి",
     whatsapp: "వాట్సాప్",
 
-
-  //footer
-  footerRights: "అన్ని హక్కులు కలవు.",
+    // Footer
+    footerRights: "అన్ని హక్కులు కలవు.",
   },
 };

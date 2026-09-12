@@ -1,13 +1,11 @@
 "use client";
 
 import { useLanguage } from "../../../src/context/LanguageContext";
-import { translations } from "../../../src/translations"; // ✅ MISSING IMPORT
-
-type Language = keyof typeof translations;
+import { translations } from "../../../src/translations";
 
 export default function KisanNagarPage() {
-  const { lang } = useLanguage() as { lang: Language };
-  const t = translations[lang as keyof typeof translations];
+  const { lang } = useLanguage();
+  const t = translations[lang];
 
   return (
     <>
@@ -56,7 +54,7 @@ export default function KisanNagarPage() {
               target="_blank"
               className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
             >
-              {t.getDirections} {/* ✅ translated */}
+              {t.getDirections}
             </a>
 
           </div>

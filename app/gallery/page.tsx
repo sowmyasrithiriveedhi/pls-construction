@@ -1,28 +1,36 @@
+"use client";
+
+import { useLanguage } from "../../src/context/LanguageContext";
+import { translations } from "../../src/translations";
+
 export default function GalleryPage() {
+  const { lang } = useLanguage();
+  const t = translations[lang];
+
   const materials = [
     {
       image: "/gallery/slab1.jpg",
-      name: "Slab & Beam Shuttering",
+      name: t.slabBeamShuttering,
     },
     {
       image: "/gallery/column1.jpg",
-      name: "Column Shuttering",
+      name: t.columnShuttering,
     },
     {
       image: "/gallery/slab2.jpg",
-      name: "Slab & Beam Shuttering",
+      name: t.slabBeamShuttering,
     },
     {
       image: "/gallery/column2.jpg",
-      name: "Column Shuttering",
+      name: t.columnShuttering,
     },
     {
       image: "/gallery/column3.jpg",
-      name: "Column Shuttering",
+      name: t.columnShuttering,
     },
     {
       image: "/gallery/wall1.jpg",
-      name: "Retaining Wall",
+      name: t.retainingWall,
     },
   ];
 
@@ -32,13 +40,13 @@ export default function GalleryPage() {
       <section className="relative h-[60vh] w-full">
         <img
           src="/gallery/gallery.png"
-          alt="Gallery"
+          alt={t.galleryTitle}
           className="absolute inset-0 w-full h-full object-cover"
         />
 
         <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
           <h1 className="text-5xl md:text-6xl font-bold text-white">
-            Gallery
+            {t.galleryTitle}
           </h1>
         </div>
       </section>

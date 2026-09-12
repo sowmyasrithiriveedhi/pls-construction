@@ -60,7 +60,6 @@ export default function Navbar() {
             <ul className="space-y-2 text-sm">
               <li><Link href="/materials/column-boxes">{t.columnBoxes}</Link></li>
               <li><Link href="/materials/cutting-machine">{t.cuttingMachine}</Link></li>
-              <li><Link href="/materials/pillar-boxes">{t.pillarBoxes}</Link></li>
               <li><Link href="/materials/sidewall-sheets">{t.sidewallSheets}</Link></li>
               <li><Link href="/materials/iron-jockeys">{t.ironJockeys}</Link></li>
               <li><Link href="/materials/slab-sheets">{t.slabSheets}</Link></li>
@@ -155,7 +154,6 @@ export default function Navbar() {
               <div className="ml-4 mt-2 space-y-2 text-sm flex flex-col transition-all duration-300">
                 <Link href="/materials/column-boxes" onClick={() => setMobileOpen(false)}>{t.columnBoxes}</Link>
                 <Link href="/materials/cutting-machine" onClick={() => setMobileOpen(false)}>{t.cuttingMachine}</Link>
-                <Link href="/materials/pillar-boxes" onClick={() => setMobileOpen(false)}>{t.pillarBoxes}</Link>
                 <Link href="/materials/sidewall-sheets" onClick={() => setMobileOpen(false)}>{t.sidewallSheets}</Link>
                 <Link href="/materials/iron-jockeys" onClick={() => setMobileOpen(false)}>{t.ironJockeys}</Link>
                 <Link href="/materials/slab-sheets" onClick={() => setMobileOpen(false)}>{t.slabSheets}</Link>

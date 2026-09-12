@@ -1,12 +1,11 @@
 "use client";
 
 import { useLanguage } from "../../src/context/LanguageContext";
-import { translations } from "../../src/translations/index";
-import { Language } from "../../src/context/LanguageContext";
+import { translations } from "../../src/translations";
 
 export default function AboutPage() {
-  const { lang } = useLanguage() as { lang: Language };
-  const t = translations[lang as keyof typeof translations];
+  const { lang } = useLanguage();
+  const t = translations[lang];
 
   return (
     <>
@@ -21,35 +20,32 @@ export default function AboutPage() {
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/50 flex items-center justify-center">
           <h1 className="text-5xl md:text-6xl font-bold text-white">
-            {t.about} {/* ✅ replaced */}
+            {t.about}
           </h1>
         </div>
       </section>
 
-      {/* Your Existing Section (unchanged) */}
+      {/* Content Section */}
       <section className="min-h-screen py-24">
         <div className="max-w-4xl mx-auto px-6 space-y-12">
 
           {/* Heading */}
           <div className="text-center space-y-4">
             <h1 className="text-4xl md:text-5xl font-bold text-white">
-              {t.aboutTitle} {/* ✅ replaced */}
+              {t.aboutTitle}
             </h1>
           </div>
 
           {/* Content */}
           <div className="space-y-6 text-gray-200 text-lg leading-relaxed text-center">
-            <p>
-              {t.aboutDesc1}
-            </p>
-
+            <p>{t.aboutDesc1}</p>
             <p>{t.aboutDesc2}</p>
           </div>
 
           {/* Tagline */}
           <div className="pt-8 border-t border-gray-700 text-center">
             <p className="text-2xl md:text-3xl font-semibold text-white tracking-wide">
-              {t.tagline} {/* ✅ replaced */}
+              {t.tagline}
             </p>
           </div>
 
