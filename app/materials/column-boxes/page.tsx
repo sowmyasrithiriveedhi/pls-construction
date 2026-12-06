@@ -1,5 +1,6 @@
 "use client";
 
+import MaterialDetail from "@/components/sections/MaterialDetail";
 import { useLanguage } from "../../../src/context/LanguageContext";
 import { translations } from "../../../src/translations";
 
@@ -8,36 +9,16 @@ export default function ColumnBoxesPage() {
   const t = translations[lang];
 
   return (
-    <>
-      <section className="relative h-[60vh] w-full">
-        <img
-          src="/materials/column-boxes.png"
-          alt="Column Boxes"
-          className="absolute inset-0 w-full h-full object-cover"
-        />
-
-        <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-          <h1 className="text-5xl md:text-6xl font-bold text-white">
-            {t.columnBoxesTitle}
-          </h1>
-        </div>
-      </section>
-
-      <section className="py-20">
-        <div className="max-w-6xl mx-auto px-6 text-center space-y-8">
-
-          <p className="text-gray-200 text-lg">
-            {t.columnBoxesDesc}
-          </p>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <img src="/materials/column1.jpg" className="rounded-lg shadow-lg hover:scale-110 transition duration-300" />
-            <img src="/materials/column2.jpg" className="rounded-lg shadow-lg hover:scale-110 transition duration-300" />
-            <img src="/materials/column3.jpg" className="rounded-lg shadow-lg hover:scale-110 transition duration-300" />
-          </div>
-
-        </div>
-      </section>
-    </>
+    <MaterialDetail
+      heroImage="/materials/column-boxes.png"
+      info={t.materialDetails.columnBoxes}
+      featuresTitle={t.materialFeaturesTitle}
+      usesTitle={t.materialUsesTitle}
+      images={[
+        "/materials/column1.jpg",
+        "/materials/column2.jpg",
+        "/materials/column3.jpg",
+      ]}
+    />
   );
 }

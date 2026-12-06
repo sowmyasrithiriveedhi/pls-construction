@@ -25,6 +25,19 @@ export default function Home() {
         image="/images/section2.jpg"
         reverse
       />
+
+      <InfoSection
+        title={t.homeTitle3}
+        description={t.homeDesc3}
+        image="/images/section3.jpg"
+      />
+
+      <InfoSection
+        title={t.homeTitle4}
+        description={t.homeDesc4}
+        image="/images/section4.jpg"
+        reverse
+      />
     </>
   );
 }
