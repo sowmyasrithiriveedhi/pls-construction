@@ -79,6 +79,29 @@ type TranslationKeys = {
     yard1: string;
     yard2: string;
     yard3: string;
+    slab7: string;
+    slab8: string;
+    slab9: string;
+    slab10: string;
+    column4: string;
+    beam3: string;
+    slab11: string;
+    yard4: string;
+    cutting1: string;
+    slab12: string;
+    shop1: string;
+    shop2: string;
+    column5: string;
+    yard5: string;
+    yard6: string;
+    yard7: string;
+    cutting2: string;
+    column6: string;
+    column7: string;
+    slab13: string;
+    yard8: string;
+    beam4: string;
+    cutting3: string;
   };
 
   // About Page
@@ -284,6 +307,29 @@ export const translations: Record<Language, TranslationKeys> = {
       yard1: "Blue Shuttering Sheets at PLS Yard",
       yard2: "Shuttering Sheets & Corner Angles Stock",
       yard3: "Complete Yard Stock – Sheets & Corner Plates",
+      slab7: "Slab Shuttering Plates on Yard Platform",
+      slab8: "Wide Steel Slab Shuttering Sheets",
+      slab9: "Stacked Steel Slab Centering Sheets",
+      slab10: "Oiled Slab Shuttering Plates Stock",
+      column4: "L-Shaped Column & Beam Corner Plates",
+      beam3: "Long Steel Beam & Sidewall Shuttering Sheets",
+      slab11: "Yard Stacks of Slab & Sidewall Sheets",
+      yard4: "Organized Shuttering Plates Yard Stock",
+      cutting1: "HiKOKI Steel & Rod Cutting Machines",
+      slab12: "Ready-to-Use Shuttering Sheets & Plates",
+      shop1: "PLS Centering Materials Signboard",
+      shop2: "PLS Centering Shop Banner",
+      column5: "PLS Stenciled Column & Beam Boxes",
+      yard5: "PLS Materials Yard Entrance",
+      yard6: "Aerial View of PLS Yard Stock",
+      yard7: "Column Boxes & Corner Plates Yard Layout",
+      cutting2: "HiKOKI Steel Cut-Off Machines",
+      column6: "Yellow & Steel L-Shaped Corner Plates",
+      column7: "Stacked Column & Flint Beam Corner Angles",
+      slab13: "Sidewall & Slab Shuttering Plates Stack",
+      yard8: "Full View of PLS Shuttering Yard",
+      beam4: "Beam & Sidewall Shuttering Plates",
+      cutting3: "HiKOKI Cutting Machines Ready for Supply",
     },
 
     // About Page
@@ -491,6 +537,29 @@ export const translations: Record<Language, TranslationKeys> = {
       yard1: "PLS యార్డ్‌లో నీలం షట్టరింగ్ షీట్లు",
       yard2: "షట్టరింగ్ షీట్లు & కార్నర్ యాంగిల్స్ స్టాక్",
       yard3: "పూర్తి యార్డ్ స్టాక్ – షీట్లు & కార్నర్ ప్లేట్లు",
+      slab7: "యార్డ్ ప్లాట్‌ఫారమ్‌పై స్లాబ్ షట్టరింగ్ ప్లేట్లు",
+      slab8: "వెడల్పైన స్టీల్ స్లాబ్ షట్టరింగ్ షీట్లు",
+      slab9: "స్టీల్ స్లాబ్ సెంటరింగ్ షీట్ల స్టాక్",
+      slab10: "ఆయిల్ చేసిన స్లాబ్ షట్టరింగ్ ప్లేట్ల స్టాక్",
+      column4: "L-ఆకారపు కాలమ్ & బీమ్ కార్నర్ ప్లేట్లు",
+      beam3: "పొడవైన స్టీల్ బీమ్ & సైడ్‌వాల్ షీట్లు",
+      slab11: "యార్డ్‌లో స్లాబ్ & సైడ్‌వాల్ షీట్ల స్టాక్",
+      yard4: "యార్డ్‌లో అమర్చిన షట్టరింగ్ ప్లేట్ల స్టాక్",
+      cutting1: "HiKOKI స్టీల్ & రాడ్ కట్టింగ్ మెషీన్లు",
+      slab12: "ఉపయోగానికి సిద్ధంగా ఉన్న షట్టరింగ్ షీట్లు",
+      shop1: "PLS సెంట్రింగ్ సామాన్లు బోర్డు",
+      shop2: "PLS సెంట్రింగ్ షాప్ బ్యానర్",
+      column5: "PLS కాలమ్ & బీమ్ బాక్స్‌లు",
+      yard5: "PLS మెటీరియల్స్ యార్డ్ ప్రవేశం",
+      yard6: "PLS యార్డ్ స్టాక్ పైనుండి దృశ్యం",
+      yard7: "కాలమ్ బాక్స్‌లు & కార్నర్ ప్లేట్ల యార్డ్",
+      cutting2: "HiKOKI స్టీల్ కట్-ఆఫ్ మెషీన్లు",
+      column6: "పసుపు & స్టీల్ L-ఆకారపు కార్నర్ ప్లేట్లు",
+      column7: "కాలమ్ & ఫ్లింట్ బీమ్ కార్నర్ యాంగిల్స్",
+      slab13: "సైడ్‌వాల్ & స్లాబ్ షట్టరింగ్ ప్లేట్లు",
+      yard8: "PLS షట్టరింగ్ యార్డ్ పూర్తి దృశ్యం",
+      beam4: "బీమ్ & సైడ్‌వాల్ షట్టరింగ్ ప్లేట్లు",
+      cutting3: "సరఫరాకు సిద్ధంగా ఉన్న HiKOKI కట్టింగ్ మెషీన్లు",
     },
 
     // About Page

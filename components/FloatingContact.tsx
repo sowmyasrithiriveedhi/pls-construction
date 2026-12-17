@@ -1,6 +1,6 @@
 "use client";
 
-import { Phone, MessageCircle } from "lucide-react";
+import { Phone } from "lucide-react";
 import { useLanguage } from "../src/context/LanguageContext";
 import { translations } from "../src/translations";
 
@@ -39,9 +39,13 @@ export default function FloatingContact() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={t.whatsapp}
-        className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-green-500 text-white shadow-xl hover:scale-110 transition duration-300 animate-pulse"
+        className="group relative flex items-center justify-center w-14 h-14 rounded-full hover:scale-110 transition duration-300 animate-pulse"
       >
-        <MessageCircle size={22} />
+        <img
+          src="/images/whatsapp-icon.png"
+          alt={t.whatsapp}
+          className="w-14 h-14 object-contain drop-shadow-xl"
+        />
 
         {/* Tooltip */}
         <span className="absolute right-16 whitespace-nowrap bg-white text-slate-800 text-sm px-3 py-1 rounded-lg shadow-md opacity-0 group-hover:opacity-100 transition font-medium">

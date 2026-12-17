@@ -13,19 +13,19 @@ export default function Hero() {
       
       {/* Background Image */}
       <Image
-        src="/images/hero.jpg"
-        alt="Construction Site"
+        src="/images/hero-shed.jpg"
+        alt="PLS Construction Materials"
         fill
         priority
-        className="object-cover"
+        className="object-cover object-[center_58%]"
       />
 
       {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/60"></div>
+      <div className="absolute inset-0 bg-black/50"></div>
 
       {/* Center Text */}
       <div className="absolute inset-0 flex items-center justify-center">
-        <h2 className="text-white text-4xl md:text-6xl font-extrabold text-center px-6">
+        <h2 className="text-white text-2xl md:text-4xl font-extrabold text-center px-6">
           {t.heroQuote}
         </h2>
       </div>
